@@ -1,0 +1,101 @@
+name: GreggEntry
+
+dependencies:
+  - QuickCheck
+  - base
+  - bytestring
+  - cereal
+  - cmdargs
+  - colour
+  - conduit
+  - conduit-zstd
+  - containers
+  - deepseq
+  - derive-storable
+  - directory
+  - dtw
+  - exceptions
+  - foldl
+  - h-raylib >= 5.5.1.0
+  - hgeometry >= 0.15
+  - hgeometry-combinatorial >= 0.15
+  - hgeometry:point
+  - hgeometry:vector
+  - hgeometry:polyLine
+  - hiraffe
+  - hmatrix
+  - hspec
+  - hzenity
+  - inline-c
+  - inline-r
+  - lens >= 5.3.2
+  - linear >= 1.23
+  - monadic-bang
+  - monoid-statistics
+  - palette
+  - pretty-show
+  - process
+  - regex-applicative
+  - split
+  - sqlite-simple
+  - template-haskell
+  - unix
+  - vector
+  - vector-space >= 0.19
+  - lens-action
+  - syb
+
+default-extensions:
+  - BlockArguments
+  - DataKinds
+  - DeriveGeneric
+  - DeriveDataTypeable
+  - DuplicateRecordFields
+  - FlexibleContexts
+  - FlexibleInstances
+  - GADTs
+  - ImplicitParams
+  - LambdaCase
+  - MultiParamTypeClasses
+  - PartialTypeSignatures
+  - PatternSynonyms
+  - QuasiQuotes
+  - RankNTypes
+  - RecordWildCards
+  - ScopedTypeVariables
+  - StandaloneDeriving
+  - TemplateHaskell
+  - TupleSections
+  - TypeApplications
+  - TypeFamilies
+  - ViewPatterns
+
+other-extensions:
+  - OverloadedStrings
+
+ghc-options:
+  - -Wno-partial-type-signatures
+
+
+executable:
+  main:
+    main.hs
+  source-dirs:
+    - .
+  dependencies:
+    - GreggEntry
+  ghc-options:
+    - -threaded
+
+library:
+    source-dirs:
+      - src
+
+tests:
+  my-tests:
+    source-dirs:
+      - .
+    main:
+      tests.hs
+    dependencies:
+      - GreggEntry

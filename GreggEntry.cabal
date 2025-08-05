@@ -1,0 +1,265 @@
+cabal-version: 3.0
+
+-- This file has been generated from package.yaml by hpack version 0.38.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           GreggEntry
+version:        0.0.0
+build-type:     Simple
+
+library
+  exposed-modules:
+      AIDTW
+      Args
+      DB
+      Deref
+      LensIO
+      PaletteSort
+      Pen
+      Rectangles
+      RGeometry
+      StaticVars
+  other-modules:
+      Paths_GreggEntry
+  autogen-modules:
+      Paths_GreggEntry
+  hs-source-dirs:
+      src
+  default-extensions:
+      BlockArguments
+      DataKinds
+      DeriveGeneric
+      DeriveDataTypeable
+      DuplicateRecordFields
+      FlexibleContexts
+      FlexibleInstances
+      GADTs
+      ImplicitParams
+      LambdaCase
+      MultiParamTypeClasses
+      PartialTypeSignatures
+      PatternSynonyms
+      QuasiQuotes
+      RankNTypes
+      RecordWildCards
+      ScopedTypeVariables
+      StandaloneDeriving
+      TemplateHaskell
+      TupleSections
+      TypeApplications
+      TypeFamilies
+      ViewPatterns
+  other-extensions:
+      OverloadedStrings
+  ghc-options: -Wno-partial-type-signatures
+  build-depends:
+      QuickCheck
+    , base
+    , bytestring
+    , cereal
+    , cmdargs
+    , colour
+    , conduit
+    , conduit-zstd
+    , containers
+    , deepseq
+    , derive-storable
+    , directory
+    , dtw
+    , exceptions
+    , foldl
+    , h-raylib >=5.5.1.0
+    , hgeometry >=0.15
+    , hgeometry-combinatorial >=0.15
+    , hgeometry:point
+    , hgeometry:polyLine
+    , hgeometry:vector
+    , hiraffe
+    , hmatrix
+    , hspec
+    , hzenity
+    , inline-c
+    , inline-r
+    , lens >=5.3.2
+    , lens-action
+    , linear >=1.23
+    , monadic-bang
+    , monoid-statistics
+    , palette
+    , pretty-show
+    , process
+    , regex-applicative
+    , split
+    , sqlite-simple
+    , syb
+    , template-haskell
+    , unix
+    , vector
+    , vector-space >=0.19
+  default-language: Haskell2010
+
+executable GreggEntry
+  main-is: main.hs
+  other-modules:
+      Paths_GreggEntry
+  autogen-modules:
+      Paths_GreggEntry
+  hs-source-dirs:
+      ./
+  default-extensions:
+      BlockArguments
+      DataKinds
+      DeriveGeneric
+      DeriveDataTypeable
+      DuplicateRecordFields
+      FlexibleContexts
+      FlexibleInstances
+      GADTs
+      ImplicitParams
+      LambdaCase
+      MultiParamTypeClasses
+      PartialTypeSignatures
+      PatternSynonyms
+      QuasiQuotes
+      RankNTypes
+      RecordWildCards
+      ScopedTypeVariables
+      StandaloneDeriving
+      TemplateHaskell
+      TupleSections
+      TypeApplications
+      TypeFamilies
+      ViewPatterns
+  other-extensions:
+      OverloadedStrings
+  ghc-options: -Wno-partial-type-signatures -threaded
+  build-depends:
+      GreggEntry
+    , QuickCheck
+    , base
+    , bytestring
+    , cereal
+    , cmdargs
+    , colour
+    , conduit
+    , conduit-zstd
+    , containers
+    , deepseq
+    , derive-storable
+    , directory
+    , dtw
+    , exceptions
+    , foldl
+    , h-raylib >=5.5.1.0
+    , hgeometry >=0.15
+    , hgeometry-combinatorial >=0.15
+    , hgeometry:point
+    , hgeometry:polyLine
+    , hgeometry:vector
+    , hiraffe
+    , hmatrix
+    , hspec
+    , hzenity
+    , inline-c
+    , inline-r
+    , lens >=5.3.2
+    , lens-action
+    , linear >=1.23
+    , monadic-bang
+    , monoid-statistics
+    , palette
+    , pretty-show
+    , process
+    , regex-applicative
+    , split
+    , sqlite-simple
+    , syb
+    , template-haskell
+    , unix
+    , vector
+    , vector-space >=0.19
+  default-language: Haskell2010
+
+test-suite my-tests
+  type: exitcode-stdio-1.0
+  main-is: tests.hs
+  other-modules:
+      Paths_GreggEntry
+  autogen-modules:
+      Paths_GreggEntry
+  hs-source-dirs:
+      ./
+  default-extensions:
+      BlockArguments
+      DataKinds
+      DeriveGeneric
+      DeriveDataTypeable
+      DuplicateRecordFields
+      FlexibleContexts
+      FlexibleInstances
+      GADTs
+      ImplicitParams
+      LambdaCase
+      MultiParamTypeClasses
+      PartialTypeSignatures
+      PatternSynonyms
+      QuasiQuotes
+      RankNTypes
+      RecordWildCards
+      ScopedTypeVariables
+      StandaloneDeriving
+      TemplateHaskell
+      TupleSections
+      TypeApplications
+      TypeFamilies
+      ViewPatterns
+  other-extensions:
+      OverloadedStrings
+  ghc-options: -Wno-partial-type-signatures
+  build-depends:
+      GreggEntry
+    , QuickCheck
+    , base
+    , bytestring
+    , cereal
+    , cmdargs
+    , colour
+    , conduit
+    , conduit-zstd
+    , containers
+    , deepseq
+    , derive-storable
+    , directory
+    , dtw
+    , exceptions
+    , foldl
+    , h-raylib >=5.5.1.0
+    , hgeometry >=0.15
+    , hgeometry-combinatorial >=0.15
+    , hgeometry:point
+    , hgeometry:polyLine
+    , hgeometry:vector
+    , hiraffe
+    , hmatrix
+    , hspec
+    , hzenity
+    , inline-c
+    , inline-r
+    , lens >=5.3.2
+    , lens-action
+    , linear >=1.23
+    , monadic-bang
+    , monoid-statistics
+    , palette
+    , pretty-show
+    , process
+    , regex-applicative
+    , split
+    , sqlite-simple
+    , syb
+    , template-haskell
+    , unix
+    , vector
+    , vector-space >=0.19
+  default-language: Haskell2010

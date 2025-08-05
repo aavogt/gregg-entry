@@ -1,0 +1,3 @@
+packages: .
+constraints: dear-imgui +sdl-renderer +sdl
+allow-newer: vector-circular:*, dtw:base, dtw:vector, dtw:vector-space, dtw:containers, vector-space:base, h-raylib:lens, h-raylib:linear, inline-r:*
